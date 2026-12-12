@@ -63,3 +63,9 @@ Límite para no cansarse: 1 resumen 05:30 · 1 aviso al empezar cada bloque · 1
 | P3 | Bandeja 🔔 (`avisos`) en Plan, Harvey y Hub | ambos |
 | P4 | Web Push en iPhone, iPad, Mac, PC y Android navegador | Supabase + ambos |
 | P5 | Harvey con IA decide el reparto (cuando haya A5) | Supabase |
+
+## 7. Diseño visual (12 dic 2026, pedido de Cristóbal)
+- **Se mantiene el diseño actual de NEXO PLAN** (`docs/css/app.css` del repo Nexo-plan): fondo #0b0f1a, tarjetas #121829, tarjeta "Ahora" con degradado cian → morado, tareas con franja de color a la izquierda, barra inferior con íconos, letra del sistema. Nada cuadrado: bordes redondeados y botones tipo pastilla.
+- **Cada botón tiene su color según la acción:** ✓ Hecha verde #00e676 · ⏭ Después azul #448aff · ✕ No pude rojo #ff5252 · ⏱ Cronómetro morado #b388ff · 📝 Nota cian #00e5ff · ↗ Abrir app = color de esa app · − rojo / + verde.
+- Sale Ejercicio. Pestañas: Hoy (con Día · Semana) · Proyectos · Agenda · Yo (progreso + ajustes).
+- Boceto: artifact "Boceto NEXO PLAN 2" en claude.ai.

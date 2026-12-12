@@ -44,6 +44,12 @@
 - [ ] C7 Semana base: tarea programada creada (domingos 5:43 p. m.), pero **sin el conector de Supabase**: hay que agregárselo desde claude.ai → Tareas programadas. Mientras tanto la semana se arma con ⚡ Organizar.
 - [x] Pruebas: 8 baterías con Playwright en iPhone 14, Pixel 7 y Windows (atrás, notas, cronómetro, Finanzas, Negocios, Plan, Aprende, Studio, Harvey, Hub)
 
+## Método para cada app (12 dic 2026)
+1. Cuestionario de 20–30 preguntas de opción múltiple (página "Diseño de apps NEXO" en claude.ai; respuestas en su base de datos `respuestas/<app>`)
+2. Boceto de la app nueva + lista de qué cambia
+3. Cristóbal aprueba → código → paso a paso para instalar y probar en cada dispositivo
+Orden: Plan → Negocios → Finanzas → Studio → Aprende → Harvey → Hub
+
 ## Fase E · NEXO PLAN 2 (ver `docs/PLAN_HORARIO.md`)
 - [x] Diseño acordado: horario ≠ agenda, tareas 1–5 × 1–5 dentro del bloque de su área, organizador automático, avisos en todos los dispositivos con bandeja 🔔
 - [ ] P1 Tareas dentro de su bloque + pantalla Ahora

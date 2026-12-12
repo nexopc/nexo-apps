@@ -30,7 +30,7 @@ Orden de cada día:
 6. Lo que no cupo → mañana (se ve en "No cupo").
 
 Cuándo corre:
-- **05:30** solo, cada día → aviso "Tu día está listo".
+- **10 min antes de levantarte** (clases 4:50 · vacaciones 8:50) → aviso "Tu día está listo".
 - Cuando cambia algo importante (tarea 🔴 nueva, cita nueva, bloque marcado "no pude").
 - **21:00** revisa lo no hecho y lo pasa a mañana.
 
@@ -69,3 +69,8 @@ Límite para no cansarse: 1 resumen 05:30 · 1 aviso al empezar cada bloque · 1
 - **Cada botón tiene su color según la acción:** ✓ Hecha verde #00e676 · ⏭ Después azul #448aff · ✕ No pude rojo #ff5252 · ⏱ Cronómetro morado #b388ff · 📝 Nota cian #00e5ff · ↗ Abrir app = color de esa app · − rojo / + verde.
 - Sale Ejercicio. Pestañas: Hoy (con Día · Semana) · Proyectos · Agenda · Yo (progreso + ajustes).
 - Boceto: artifact "Boceto NEXO PLAN 2" en claude.ai.
+
+## 8. Ajustes del 12 dic 2026 (respuestas de Cristóbal)
+- **NEXO PC es un proyecto pausado**, no un área: no pide horas ni bloques hasta que se reactive.
+- **El día se arma 10 min antes de levantarte**, según el horario activo: clases → 4:50 a. m. (se levanta 5:00) · vacaciones → 8:50 a. m. (se levanta 9:00–10:00). La hora de levantarse se edita en Yo › Horario base.
+- Avisos que se repiten: máximo 2 veces (a los 10 y 20 min) y luego quedan en la bandeja; se puede cambiar en Yo › Avisos.

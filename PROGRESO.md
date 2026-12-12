@@ -51,6 +51,7 @@
 - [ ] P3 Bandeja 🔔 en Plan, Harvey y Hub
 - [ ] P4 Web Push (iPhone, iPad, Mac, PC, Android navegador)
 - [ ] P5 Reparto con IA (cuando haya A5)
+- [ ] Después: Studio con el formato de guion de Word (acciones numeradas, ángulo, repetir escena con otra persona, pegar desde Word) — ver `docs/STUDIO_V3.md` al final
 
 ## Siguiente
 - [ ] Primer inicio de sesión real con Google en Android, iPhone y PC (comprobar A4)

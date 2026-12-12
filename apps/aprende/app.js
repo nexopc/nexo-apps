@@ -4,7 +4,7 @@ import { timer } from '../../core/timer.js';
 import { DAYS, studiedMin, topicNeed, topicDone, score, addDays, mondayOf, weekday } from '../../core/planner.js';
 import { PLAN_URL } from '../../core/planlink.js';
 
-const VERSION = '2.1.0';
+const VERSION = '2.1.1';
 const INTERVAL = [1, 2, 4, 8, 16]; // días por caja (sistema Leitner)
 const sname = (id) => store.get('subjects', id)?.name || '';
 const daysTo = (d) => Math.round((new Date(d + 'T12:00') - new Date(fmt.today() + 'T12:00')) / 864e5);

@@ -48,11 +48,18 @@ function open(refresh) {
 export function mountBell(target) {
   const b = document.createElement('button');
   b.type = 'button'; b.className = 'icon-btn nexo-bell'; b.setAttribute('aria-label', 'Avisos');
-  b.style.cssText = 'position:relative;' + (target ? '' : 'position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;z-index:30;');
+  b.style.position = 'relative';
   const paint = () => { const n = unread(); b.innerHTML = '🔔' + (n ? `<b style="position:absolute;top:-3px;right:-4px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#ff5252;color:#fff;font-size:10.5px;line-height:18px;text-align:center">${n > 9 ? '9+' : n}</b>` : ''); };
   const refresh = () => load().then(paint).catch(paint);
   b.onclick = () => open(paint);
-  (target ? target.prepend(b) : document.body.appendChild(b));
+  // sin destino: entra a la barra de arriba de la app (antes flotaba y tapaba el botón ⚙ de Harvey)
+  const place = (n = 0) => {
+    const t = target || document.querySelector('.top-actions');
+    if (t) { t.prepend(b); return; }
+    if (n < 100) setTimeout(() => place(n + 1), 50);
+    else { b.style.cssText = 'position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;z-index:30;'; document.body.appendChild(b); }
+  };
+  place();
   paint();
   cloud.onAuth(() => refresh());
   document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });

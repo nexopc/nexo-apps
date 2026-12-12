@@ -276,6 +276,10 @@ export async function boot({ appId, version, modules, home, staticHome = false, 
   const fab = h('<button class="fab" aria-label="Agregar" title="Agregar (N)">＋</button>');
   const dock = h(`<button class="harvey-dock" aria-label="Preguntar a Harvey"><span class="av">H</span>Harvey</button>`);
   if (appId !== 'harvey') document.body.append(fab, dock);
+  // Celular/tablet: burbuja grande con flecha, ~1 cm debajo de la barra (en iPhone el botón de arriba choca con el reloj y la isla)
+  const backBub = h('<button class="back-bubble" aria-label="Atrás"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H6M12 5l-7 7 7 7"/></svg></button>');
+  backBub.onclick = () => { haptic(5); goBack(); };
+  document.body.append(backBub);
   const notesBtn = h('<button class="notes-fab" aria-label="Notas" title="Notas (Alt+N)">📝</button>');
   const bubble = h('<button class="timer-bubble" hidden aria-label="Cronómetro"><span class="tb-dot"></span><b class="tb-t">0:00</b><span class="tb-l"></span></button>');
   if (appId === 'harvey') { notesBtn.className = 'icon-btn'; root.querySelector('.top-actions').prepend(notesBtn); } // en el chat no tapa los botones Sí / No

@@ -4,7 +4,7 @@ import { cloud } from '../../core/sync.js';
 import { APPS, LOGOS } from '../../core/registry.js';
 import { SCHEMA } from '../../core/schema.js';
 
-const VERSION = '2.1.0';
+const VERSION = '2.1.1';
 const initialQ = location.hash.startsWith('#q=') ? decodeURIComponent(location.hash.slice(3)) : '';
 if (initialQ) history.replaceState(null, '', '#home');
 const harvey = () => import('../../core/harvey.js');

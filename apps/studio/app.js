@@ -9,7 +9,7 @@ import { mapaEditor } from './mapa.js';
 import { crearCliente, clientesMod } from './clientes.js';
 import { subirFoto, pintarFotos, borrarFoto } from '../../core/fotos.js';
 
-const VERSION = '3.2.0';
+const VERSION = '3.2.1';
 let API = null;
 
 // ---------- 🎙 idea por voz ----------

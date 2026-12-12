@@ -7,7 +7,7 @@ import { money, cobradoMes, metaMes, semaforo, porCobrar, trabajosActivos, saldo
 import { cotizar, Q, resetQ, compartirCotizacion } from './cotizar.js';
 import { planes, empresas, crearMenu } from './catalogo.js';
 
-const VERSION = '3.0.0';
+const VERSION = '3.0.1';
 const clientesMod = fromSchema('clients', { id: 'clientes-f', title: 'Cliente', single: 'cliente' });
 const prospMod = fromSchema('prospects', { id: 'prospectos', title: 'Prospectos', icon: '🎯', single: 'prospecto', preset: () => ({ temp: 'tibio', stage: 'nuevo', nextDate: fmt.today() }) });
 const jobMod = fromSchema('jobs', { id: 'trabajo-f', title: 'Trabajo', single: 'trabajo' });

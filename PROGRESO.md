@@ -52,7 +52,7 @@ Orden: Plan → Negocios → Finanzas → Studio → Aprende → Harvey → Hub
 
 ## Fase E · NEXO PLAN 2 (ver `docs/PLAN_HORARIO.md`)
 - [x] Diseño acordado: horario ≠ agenda, tareas 1–5 × 1–5 dentro del bloque de su área, organizador automático, avisos en todos los dispositivos con bandeja 🔔
-- [ ] P1 Tareas dentro de su bloque + pantalla Ahora
+- [x] P1 (NEXO PLAN 2.0, repo Nexo-plan): pantalla Ahora con todas las tareas del bloque (imp × urg, urgencia sube sola cerca de la fecha), botones de colores (Hecha, Después, No pude, Tiempo, Nota, abrir app), deslizar, conteo de tareas por bloque, área en proyectos propios, barra Hoy · Proyectos · Agenda · Yo (sin Ejercicio). Probado en iPhone 14, Pixel 7 y PC (simulado). Falta publicar en main.
 - [ ] P2 Organizador automático (05:30, al cambiar, 21:00) + deshacer
 - [ ] P3 Bandeja 🔔 en Plan, Harvey y Hub
 - [ ] P4 Web Push (iPhone, iPad, Mac, PC, Android navegador)

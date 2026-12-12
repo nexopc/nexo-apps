@@ -134,4 +134,5 @@ const conexiones = { id: 'conexiones', title: 'Conexiones', icon: '🔌',
       <p class="muted" style="font-size:13px;margin-top:14px">Detalle técnico y pasos: docs/CONEXIONES.md en tu repositorio.</p>`;
   } };
 
+import('../../core/bandeja.js').then((m) => m.mountBell()).catch(() => {}); // 🔔 la misma bandeja de NEXO PLAN
 await boot({ appId: 'harvey', version: VERSION, home, staticHome: true, modules: [resumen, avisosMod, vida, cerebros, memoria, conexiones] });

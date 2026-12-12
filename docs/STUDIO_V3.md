@@ -71,3 +71,24 @@ Acento rosa `#FF4F9A`, tema oscuro, mismo tamaño que los bocetos (`studio-estil
 - **Escena**: "ESC 1" + nombre opcional, 4 selectores (Interior/Exterior · momento · ambiente · luz), "＋ Detalles" (lugar exacto o guardado, fecha y hora, sonido, música, nota de Filmora, utilería, vestuario, qué prepara el cliente).
 - **Filas de colores** en el orden que quiera, sin llenar nada: 🟧 Persona (quién + qué dice, 🎙), 🟦 Plano (tipo, segundos, qué se ve, 🗺 mapa propio), 🟥 Cámara (dónde se ubica + qué mira); "⋯" para 🔤 texto en pantalla y 📝 nota. ⋮ por fila: subir, bajar, duplicar, borrar (deshacer).
 - Se conserva todo lo anterior (gancho, llamado, música, editar, entregar, plan del mes, lugares, números). Internamente las filas se guardan como planos con items (lo de antes de la primera fila Plano va en un plano "auto").
+
+## Pendiente (12 dic 2026): guion como lo escribe Cristóbal en Word
+Formato real que usa (ejemplo: video de 6 escenas, una persona por escena):
+```
+GUION 1
+Escena 1: lugar 1
+  Plano 1: detalle picado
+    Acción 1: prende la vela
+  Plano 2: medio a los ojos
+    Acción 1: habla a cámara
+    Persona 1: "texto que dice"        ← en rojo
+    Acción 2: tira la candela al lado… derecho
+Escena 2: lugar 2  (mismos planos y acciones, cambia persona y texto)
+```
+Qué debe hacer Studio (después de NEXO PLAN 2):
+1. **Acción** como fila propia y numerada dentro de cada plano (hoy solo existe "hace" dentro de Persona).
+2. **Ángulo** en el plano (picado, contrapicado, a los ojos…) junto al tipo (detalle, medio…).
+3. **Repetir escena con otra persona**: copia planos y acciones, deja vacíos persona, texto y lugar.
+4. **Pegar desde Word**: reconoce "Escena N:", "Plano N:", "Acción N:", "Persona N:" y arma el árbol.
+5. **Revisar huecos**: avisa acciones sin terminar ("al lado…") o planos que faltan.
+6. Vista **texto** igual a la de Word (diálogos en rojo) y exportar así; "Grabar por lugar" junta escenas del mismo lugar.

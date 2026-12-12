@@ -1,0 +1,5 @@
+-- NEXO PLAN 2 (12 dic 2026): avisos con la app cerrada (Web Push) + bandeja única.
+-- Aplicada en el proyecto `nexo` con el conector de Supabase. Tablas: push_subs, avisos, push_config (solo servidor).
+-- Función RPC avisos_reemplazar(desde, hasta, items). Reloj: cron `nexo-push` cada minuto → Edge Function `push`
+-- (cabecera x-cron con el secreto de push_config). Limpieza diaria `nexo-push-limpieza` (avisos > 30 días).
+-- Ver el SQL completo en el historial de migraciones del proyecto (list_migrations: plan2_avisos_push).

@@ -120,6 +120,8 @@
     body.querySelector('[data-login]')?.addEventListener('click', () => cloud.signIn().catch((e) => toast(e.message || 'No se pudo entrar')));
   };
   document.getElementById('cfg').onclick = () => openSettings();
+  // 🔔 bandeja única (la llena NEXO PLAN)
+  import('./core/bandeja.js').then((m) => m.mountBell(document.querySelector('.hub-head .row'))).catch(() => {});
   if (cloud.available()) {
     const chip = document.getElementById('cloud');
     const LABEL = { local: '● entrar con Google', conectando: '● conectando…', sincronizado: '● sincronizado', 'sin-internet': '● sin internet', error: '● error de sincronización' };

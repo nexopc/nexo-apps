@@ -44,6 +44,21 @@
 - [ ] C7 Semana base: tarea programada creada (domingos 5:43 p. m.), pero **sin el conector de Supabase**: hay que agregárselo desde claude.ai → Tareas programadas. Mientras tanto la semana se arma con ⚡ Organizar.
 - [x] Pruebas: 8 baterías con Playwright en iPhone 14, Pixel 7 y Windows (atrás, notas, cronómetro, Finanzas, Negocios, Plan, Aprende, Studio, Harvey, Hub)
 
+## Método para cada app (12 dic 2026)
+1. Cuestionario de 20–30 preguntas de opción múltiple (página "Diseño de apps NEXO" en claude.ai; respuestas en su base de datos `respuestas/<app>`)
+2. Boceto de la app nueva + lista de qué cambia
+3. Cristóbal aprueba → código → paso a paso para instalar y probar en cada dispositivo
+Orden: Plan → Negocios → Finanzas → Studio → Aprende → Harvey → Hub
+
+## Fase E · NEXO PLAN 2 (ver `docs/PLAN_HORARIO.md`)
+- [x] Diseño acordado: horario ≠ agenda, tareas 1–5 × 1–5 dentro del bloque de su área, organizador automático, avisos en todos los dispositivos con bandeja 🔔
+- [x] P1 (NEXO PLAN 2.0, repo Nexo-plan): pantalla Ahora con todas las tareas del bloque (imp × urg, urgencia sube sola cerca de la fecha), botones de colores (Hecha, Después, No pude, Tiempo, Nota, abrir app), deslizar, conteo de tareas por bloque, área en proyectos propios, barra Hoy · Proyectos · Agenda · Yo (sin Ejercicio). Probado en iPhone 14, Pixel 7 y PC (simulado).
+- [x] P2 Organizador automático (`js/organizador.js`): arma el día 10 min antes de levantarte (clases 5:00 · vacaciones 9:00, editable), al cambiar tareas/agenda, cada 5 min con la app abierta y desde las 21:00 el día siguiente. Clases, colegio, citas 🔒, bloques empezados o marcados no se tocan; proyecto pausado → Libre; área con tareas gana tiempo de áreas sin tareas (sin bajar de horas seguras, máx. +2 h/día); Libre solo para 🔴; no cupo → mañana; fin de semana compensa horas seguras (solo lo marcado ✕). ↩ Deshacer. Editor de áreas (seguras/esperadas) en Yo.
+- [x] P3 Bandeja 🔔 (tabla `avisos`) en NEXO PLAN (`js/avisos.js`), Harvey y el Hub (`core/bandeja.js`)
+- [x] P4 Web Push: tablas `push_subs`/`avisos`/`push_config`, Edge Function `push` (claves VAPID creadas en el servidor), `pg_cron` cada minuto, repite máx. 2 veces, silencio 10 pm–5 am y en clase. Cifrado verificado (RFC 8291). Activar en cada dispositivo: Yo → Avisos en este dispositivo. Pendiente: probar en los celulares reales.
+- [ ] P5 Reparto con IA (cuando haya A5)
+- [ ] Después: Studio con el formato de guion de Word (acciones numeradas, ángulo, repetir escena con otra persona, pegar desde Word) — ver `docs/STUDIO_V3.md` al final
+
 ## Siguiente
 - [ ] Primer inicio de sesión real con Google en Android, iPhone y PC (comprobar A4)
 - [ ] Guardar el perfil privado en Supabase (tabla `perfil`) para que Harvey te conozca

@@ -44,6 +44,14 @@
 - [ ] C7 Semana base: tarea programada creada (domingos 5:43 p. m.), pero **sin el conector de Supabase**: hay que agregárselo desde claude.ai → Tareas programadas. Mientras tanto la semana se arma con ⚡ Organizar.
 - [x] Pruebas: 8 baterías con Playwright en iPhone 14, Pixel 7 y Windows (atrás, notas, cronómetro, Finanzas, Negocios, Plan, Aprende, Studio, Harvey, Hub)
 
+## Fase E · NEXO PLAN 2 (ver `docs/PLAN_HORARIO.md`)
+- [x] Diseño acordado: horario ≠ agenda, tareas 1–5 × 1–5 dentro del bloque de su área, organizador automático, avisos en todos los dispositivos con bandeja 🔔
+- [ ] P1 Tareas dentro de su bloque + pantalla Ahora
+- [ ] P2 Organizador automático (05:30, al cambiar, 21:00) + deshacer
+- [ ] P3 Bandeja 🔔 en Plan, Harvey y Hub
+- [ ] P4 Web Push (iPhone, iPad, Mac, PC, Android navegador)
+- [ ] P5 Reparto con IA (cuando haya A5)
+
 ## Siguiente
 - [ ] Primer inicio de sesión real con Google en Android, iPhone y PC (comprobar A4)
 - [ ] Guardar el perfil privado en Supabase (tabla `perfil`) para que Harvey te conozca

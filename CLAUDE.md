@@ -14,9 +14,10 @@ Datos personales del dueño (perfil, horario, metas): **no van en este repo púb
 | Plan de ventas | Servicios, precios, combos, meta diaria y registro diario se cargan como datos en Supabase (no en el código). |
 | Colores | Base actual + acentos del documento de diseño; panel de 4 botones en el mismo lugar. |
 | Cerebros | Donna agenda · Louis contabilidad · Harvey estrategia y clientes (jefe) · Mike astuto y analítico · Jessica visión. Inspirados en Suits; frases originales. |
-| Cambios hechos por Harvey | Siempre con tarjeta Sí / No. |
+| Cambios hechos por Harvey | Siempre con tarjeta Sí / No. Excepción (12 dic 2026): el organizador del horario aplica solo y deja ↩ deshacer. |
 | Semana base | ⚡ Organizar en NEXO PLAN (por día); la tarea programada del domingo queda pendiente del conector de Supabase. |
-| Avisos | Notificaciones locales del dispositivo + mensaje en el chat de Harvey (push real con servidor queda para V2). |
+| Avisos | (12 dic 2026) Push real ya, no V2: APK Android nativo + Web Push (iPhone/iPad instalados, Mac, PC) con Supabase `push_subs` + `pg_cron`. Bandeja 🔔 única (`avisos`) en NEXO PLAN; Harvey y Hub la leen. Ver `docs/PLAN_HORARIO.md`. |
+| Horario vs Agenda | (12 dic 2026) Horario = bloques de área; Agenda = cosas puntuales 🔒 que mandan; tareas (imp 1–5 × urg 1–5) van dentro del bloque de su área. El organizador corre solo (05:30, al cambiar, 21:00), agranda/achica bloques flexibles, bloque sin tareas queda vacío, con ↩ deshacer. |
 
 ## Reglas
 - Cambio → prueba en Android, iPhone y Windows → Git → `PROGRESO.md`.

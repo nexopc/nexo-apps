@@ -299,3 +299,18 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.15; margin: 0; text-wra
 
 .fab.wide { width: auto; padding: 0 20px; border-radius: 18px; font-size: 16px; gap: 6px; display: flex; align-items: center; }
 [data-os="ios"] .fab.wide { display: flex; }
+
+/* ---------- Burbuja ‹ atrás grande (celular y tablet, en todas las apps) ----------
+   ~1 cm más abajo que la barra de arriba. Al inicio de una app vuelve al Hub. PC conserva "‹ Atrás" en la barra. */
+.back-bubble { position: fixed; z-index: 70; left: max(12px, var(--safe-l)); top: calc(var(--safe-t) + 66px); width: 56px; height: 56px; border-radius: 50%; border: 0;
+  display: grid; place-items: center; color: #fff; background: var(--c-edit); cursor: pointer; -webkit-tap-highlight-color: transparent;
+  box-shadow: 0 8px 22px color-mix(in srgb, var(--c-edit) 40%, transparent), 0 2px 8px rgba(0,0,0,.45); transition: transform .12s; }
+.back-bubble:active { transform: scale(.9); }
+[data-os="windows"] .back-bubble, [data-os="desktop"] .back-bubble { display: none; }
+html:not([data-os="windows"]):not([data-os="desktop"]) .back-btn { display: none !important; }
+html:not([data-os="windows"]):not([data-os="desktop"]) .shell > .main { padding-top: 76px; }
+html:not([data-os="windows"]):not([data-os="desktop"]) .sheet { max-height: calc(100vh - var(--safe-t) - 132px); max-height: calc(100dvh - var(--safe-t) - 132px); }
+html:not([data-os="windows"]):not([data-os="desktop"]) .sheet-x { width: 42px; height: 42px; font-size: 17px; }
+@media (max-width: 440px) { [data-os="ios"] .brand > span:last-child { display: block; } }   /* el nombre vuelve: ya no hay "‹ Atrás" en la barra */
+html:not([data-os="windows"]):not([data-os="desktop"]) .shell > .login-banner { margin-left: calc(max(12px, var(--safe-l)) + 66px); min-height: 56px; }
+html:not([data-os="windows"]):not([data-os="desktop"]) .shell:has(> .login-banner) > .main { padding-top: 16px; }
